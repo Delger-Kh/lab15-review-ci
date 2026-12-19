@@ -24,3 +24,4 @@ mvn verify
 ## Review
 
 PR бүрийг `review-checklist.md`-ээр шалгана.
+test
