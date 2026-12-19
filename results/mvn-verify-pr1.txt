@@ -80,11 +80,11 @@ Caused by: java.lang.IllegalArgumentException: Unsupported class file major vers
 	at org.jacoco.agent.rt.internal_aeaf9ab.core.instr.Instrumenter.instrument(Instrumenter.java:109)
 	... 34 more
 [INFO] Running mn.edu.must.sqat.CalculatorTest
-[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.128 s -- in mn.edu.must.sqat.CalculatorTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.231 s -- in mn.edu.must.sqat.CalculatorTest
 [INFO] 
 [INFO] Results:
 [INFO] 
-[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0
 [INFO] 
 [INFO] 
 [INFO] --- jar:3.5.0:jar (default-jar) @ lab15-review-ci ---
@@ -101,6 +101,6 @@ Caused by: java.lang.IllegalArgumentException: Unsupported class file major vers
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  6.116 s
-[INFO] Finished at: 2026-12-19T14:05:19+08:00
+[INFO] Total time:  5.114 s
+[INFO] Finished at: 2026-12-19T14:19:38+08:00
 [INFO] ------------------------------------------------------------------------

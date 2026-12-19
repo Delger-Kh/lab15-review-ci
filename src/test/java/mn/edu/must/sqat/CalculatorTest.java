@@ -55,6 +55,12 @@ class CalculatorTest {
     }
 
     @Test
+    @DisplayName("multiply: int халилт үед ArithmeticException")
+    void multiplyOverflowThrows() {
+        assertThrows(ArithmeticException.class, () -> calc.multiply(Integer.MAX_VALUE, 2));
+    }
+
+    @Test
     @DisplayName("divide: энгийн тохиолдол")
     void divideBasic() {
         assertEquals(5, calc.divide(10, 2));
@@ -65,6 +71,12 @@ class CalculatorTest {
     void divideTruncatesTowardZero() {
         assertEquals(3, calc.divide(7, 2));
         assertEquals(-3, calc.divide(-7, 2));
+    }
+
+    @Test
+    @DisplayName("divide: сөрөг хуваагч")
+    void divideNegativeDivisor() {
+        assertEquals(-3, calc.divide(7, -2));
     }
 
     @Test

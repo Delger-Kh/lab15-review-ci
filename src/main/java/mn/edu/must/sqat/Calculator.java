@@ -18,13 +18,19 @@ public final class Calculator {
         return a - b;
     }
 
-    /** Хоёр тооны үржвэр. */
+    /**
+     * Хоёр тооны үржвэр.
+     *
+     * @throws ArithmeticException үр дүн int-ийн хязгаараас хэтэрвэл (overflow)
+     */
     public int multiply(int a, int b) {
-        return a * b;
+        return Math.multiplyExact(a, b);
     }
 
     /**
      * Бүхэл тоон хуваалт. Java-гийн int хуваалтын адил үр дүн 0 руу таслагдана: divide(-7, 2) == -3.
+     *
+     * <p>Хязгаарлалт: divide(Integer.MIN_VALUE, -1) нь Java-гийн / операторын адил Integer.MIN_VALUE буцаана.</p>
      *
      * @throws IllegalArgumentException b == 0 үед
      */
